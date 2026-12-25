@@ -1,6 +1,6 @@
 cask "axon-llm-dispenser" do
-  version "0.8.26"
-  sha256 "447a1ceb426c116e43722baf470b62b19f2ae61f247846857ecb5a510b7a13ea"
+  version "0.8.27"
+  sha256 "9aa69655c0280d70395b6d1bf75f54019a9551a05f8dd97971978c10cc9fa5e7"
 
   url "https://github.com/dncore/axon-llm-dispenser/releases/download/v#{version}/axon-llm-dispenser-macos-v#{version}.zip"
   name "Axon"
